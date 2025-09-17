@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:paddingTop="40dp"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/border"
+        android:paddingVertical="8dp">
+
+        <!-- Nút Back -->
+        <Button
+            android:id="@+id/bBack"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:drawableStart="@drawable/baseline_arrow_back_ios_24"
+            android:textSize="18sp"
+            android:background="@drawable/border"/>
+
+        <!-- Tiêu đề Options -->
+        <TextView
+            android:id="@+id/title_options"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Options"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1E6C86"
+            android:layout_marginHorizontal="40dp"/>
+
+        <!-- Nút Save -->
+        <Button
+            android:id="@+id/save_button"
+            android:layout_width="8dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:drawableEnd="@drawable/baseline_save_24"
+            android:textSize="18sp"
+            android:textAlignment="textEnd"
+            android:background="@drawable/border"/>
+    </LinearLayout>
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chỉnh sửa Clef"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:paddingTop="8dp" />
+
+    <!-- Treble Clef -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="8dp">
+
+        <!-- Checkbox Treble -->
+        <CheckBox
+            android:id="@+id/checkbox_treble_range"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:text="Treble (C3 - A6)" />
+
+        <!-- Slider Treble -->
+        <com.google.android.material.slider.RangeSlider
+            android:id="@+id/slider_treble"
+            android:layout_width="20dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:valueFrom="1"
+            android:valueTo="27"
+            android:stepSize="1"
+            android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"
+            app:values="@array/initial_slider_values"/>
+
+        <!-- Nhóm nút -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:id="@+id/random_treble"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_shuffle"
+                android:contentDescription="Random"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+
+            <ImageButton
+                android:id="@+id/save_treble"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_save"
+                android:contentDescription="Save"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+
+            <ImageButton
+                android:id="@+id/pick_treble"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_folder"
+                android:contentDescription="Pick"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Alto Clef -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="8dp">
+
+        <CheckBox
+            android:id="@+id/checkbox_alto_range"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:text="Alto (D2 - B5)" />
+
+        <com.google.android.material.slider.RangeSlider
+            android:id="@+id/slider_alto"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:valueFrom="1"
+            android:valueTo="27"
+            android:stepSize="1"
+            android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"
+            app:values="@array/initial_slider_values"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:id="@+id/random_alto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_shuffle"
+                android:contentDescription="Random"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+
+            <ImageButton
+                android:id="@+id/save_alto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_save"
+                android:contentDescription="Save"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+
+            <ImageButton
+                android:id="@+id/pick_alto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_folder"
+                android:contentDescription="Pick"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Bass Clef -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="8dp">
+
+        <CheckBox
+            android:id="@+id/checkbox_bass_range"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:text="Bass (E1 - C5)" />
+
+        <com.google.android.material.slider.RangeSlider
+            android:id="@+id/slider_bass"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:valueFrom="1"
+            android:valueTo="27"
+            android:stepSize="1"
+            android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"
+            app:values="@array/initial_slider_values"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:id="@+id/random_bass"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_shuffle"
+                android:contentDescription="Random"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+
+            <ImageButton
+                android:id="@+id/save_bass"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_save"
+                android:contentDescription="Save"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+
+            <ImageButton
+                android:id="@+id/pick_bass"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_folder"
+                android:contentDescription="Pick"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="8dp">
+
+        <TextView
+            android:layout_width="16dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Thời gian chơi"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <Spinner
+            android:id="@+id/duration_spinner"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:entries="@array/duration_options"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="8dp">
+
+        <TextView
+            android:layout_width="16dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Định dạng tên nốt"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <Spinner
+            android:id="@+id/note_names_spinner"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:entries="@array/note_name_formats"/>
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tuỳ chỉnh khác"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"/>
+    <CheckBox
+        android:id="@+id/sharp_flat_checkbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hiển thị Sharp (#) hoặc Flat (♭)"
+        android:textSize="16sp"
+        android:paddingTop="8dp"/>
+
+</LinearLayout>

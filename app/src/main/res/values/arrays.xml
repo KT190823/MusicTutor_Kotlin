@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="initial_slider_values">
+        <item>1</item>
+        <item>27</item>
+    </array>
+
+    <string-array name="duration_options">
+        <item>1 phút</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>Không giới hạn</item>
+    </string-array>
+
+    <string-array name="note_name_formats">
+        <item>C, D, E, F, G, A, B</item>
+        <item>C, D, E, F, G, A, H</item>
+        <item>Do, Re, Mi, Fa, Sol, La, Si</item>
+        <item>Do, Re, Mi, Fa, Sol, La, Ti</item>
+    </string-array>
+</resources>
